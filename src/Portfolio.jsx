@@ -360,7 +360,12 @@ export default function Portfolio() {
       <footer className="relative z-10 border-t border-white/[0.08] px-5 py-7 sm:px-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 text-xs text-slate-600 sm:flex-row">
           <p>© {new Date().getFullYear()} N. Datta Sai Ram Kumar. Built with curiosity.</p>
-          <a href="https://github.com/NGamerHere" target="_blank" rel="noreferrer" className="transition hover:text-cyan-300">Source on GitHub <ArrowUpRight className="inline" size={13} /></a>
+          <nav aria-label="Footer links" className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-slate-400">
+            <a href="/privacy-policy.html" className="transition hover:text-cyan-300">Privacy Policy</a>
+            <a href="/terms-and-conditions.html" className="transition hover:text-cyan-300">Terms and Conditions</a>
+            <a href="/data-deletion.html" className="transition hover:text-cyan-300">Data Deletion</a>
+            <a href="https://github.com/NGamerHere" target="_blank" rel="noreferrer" className="transition hover:text-cyan-300">Source on GitHub <ArrowUpRight className="inline" size={13} /></a>
+          </nav>
         </div>
       </footer>
     </main>
